@@ -39,3 +39,13 @@ Planung des Projeks
 
 # Formulare
 
+1. Reiter (wie bei Klassenseite)
+2. Tabelle mit Schülernamen und Kästchen für Formular
+3. Drucken Butten (als PDF ausgeben)
+
+# Hausaufgaben
+
+1. Reiter (wie bei Klassenliste)
+2. Hausaufgabe aufgeben (WAS/zuWANN/FACH)
+3. Kontrolle anhand von Klassenliste (JA/NEIN)
+4. Aufstellung der nicht gemachten HA
