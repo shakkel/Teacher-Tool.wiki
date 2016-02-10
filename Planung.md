@@ -10,5 +10,5 @@ Planung des Projeks
 1. Reiter
 * Klassen Dropbown
 * Formulare anpassen
-* > Option> 
-* > Logout> 
+* "Option"
+* "Logout" 
