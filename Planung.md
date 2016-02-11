@@ -49,3 +49,14 @@ Planung des Projeks
 2. Hausaufgabe aufgeben (WAS/zuWANN/FACH)
 3. Kontrolle anhand von Klassenliste (JA/NEIN)
 4. Aufstellung der nicht gemachten HA
+
+# Sonstiges
+
+1. Reiter (wie bei Klassenliste)
+2. Zwei Button für * Geld einsammeln
+                   * Noten eintragen
+
+# Optionen
+
+1. Reiter ?
+2. PW ändern
