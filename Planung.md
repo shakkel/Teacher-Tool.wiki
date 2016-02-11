@@ -60,3 +60,13 @@ Planung des Projeks
 
 1. Reiter ?
 2. PW ändern
+
+
+## Ziele
+
+1. Import von Scülern (csv)
+2. Schüler erfassen
+3. Anwesenheit
+4. Stundenplan hinzufügen
+5. Arbeiten hinzufügen
+6.
