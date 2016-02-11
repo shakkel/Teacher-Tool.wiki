@@ -69,4 +69,4 @@ Planung des Projeks
 3. Anwesenheit
 4. Stundenplan hinzufügen
 5. Arbeiten hinzufügen
-6.
+6. Noten Eingabe (mit Punktesystem)
