@@ -1,10 +1,4 @@
 Hakkel:
-* Home:
-* -> Raumverwaltung
-* -> Lehrer Facher Edit
-* Klassen
-* -> Stundenplan verwaltung
-
 
 Hilfers:
 
