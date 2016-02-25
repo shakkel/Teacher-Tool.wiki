@@ -1,4 +1,4 @@
-Hakkle:
+Hakkel:
 * Home:
 * -> Raumverwaltung
 * -> Lehrer Facher Edit
