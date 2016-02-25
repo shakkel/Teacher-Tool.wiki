@@ -1,9 +1,9 @@
 Hakkle:
 * Home:
-1.  Raumverwaltung
-2. Lehrer Facher Edit
+* -> Raumverwaltung
+* -> Lehrer Facher Edit
 * Klassen
-1.  Stundenplan verwaltung
+* -> Stundenplan verwaltung
 
 
 Hilfers:
